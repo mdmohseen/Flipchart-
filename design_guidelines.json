@@ -1,0 +1,191 @@
+{
+  "identity": {
+    "name": "Express Animate",
+    "persona": "E1: The Anti-AI Designer",
+    "archetype": "Electric & Neon (Future, Speed, Disruption)",
+    "tone": "Cinematic, Powerful, Frictionless",
+    "mission": "Empower creators to generate studio-quality video from text in seconds."
+  },
+  "typography": {
+    "primary_font": "Manrope",
+    "secondary_font": "Outfit",
+    "mono_font": "JetBrains Mono",
+    "font_weights": {
+      "light": 300,
+      "regular": 400,
+      "medium": 500,
+      "bold": 700,
+      "black": 900
+    },
+    "usage": {
+      "headings": "Outfit (Bold/Black) - Tight tracking",
+      "body": "Manrope (Regular/Medium) - Relaxed leading",
+      "ui_labels": "Manrope (SemiBold) - Uppercase, wide tracking",
+      "code": "JetBrains Mono"
+    },
+    "cdn_links": [
+      "https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;700&family=Outfit:wght@400;700;900&family=JetBrains+Mono:wght@400;500&display=swap"
+    ]
+  },
+  "colors": {
+    "palette": {
+      "background": "#050505",
+      "foreground": "#FAFAFA",
+      "card": "#0A0A0A",
+      "card_foreground": "#FFFFFF",
+      "popover": "#0A0A0A",
+      "popover_foreground": "#FFFFFF",
+      "primary": "#6366F1",
+      "primary_foreground": "#FFFFFF",
+      "secondary": "#171717",
+      "secondary_foreground": "#FAFAFA",
+      "muted": "#171717",
+      "muted_foreground": "#A3A3A3",
+      "accent": "#262626",
+      "accent_foreground": "#FAFAFA",
+      "destructive": "#EF4444",
+      "destructive_foreground": "#FFFFFF",
+      "border": "#262626",
+      "input": "#262626",
+      "ring": "#6366F1"
+    },
+    "gradients": {
+      "hero_glow": "radial-gradient(circle at center, rgba(99, 102, 241, 0.15) 0%, rgba(5, 5, 5, 0) 70%)",
+      "glass_surface": "linear-gradient(180deg, rgba(255, 255, 255, 0.05) 0%, rgba(255, 255, 255, 0.01) 100%)",
+      "active_border": "linear-gradient(90deg, #6366F1 0%, #A855F7 50%, #6366F1 100%)"
+    },
+    "forbidden": [
+      "#7351B7",
+      "#1B93A4"
+    ]
+  },
+  "spacing": {
+    "scale": "Tailwind Default (p-1 to p-64)",
+    "philosophy": "Generous. Use 2x standard spacing for marketing sections. Dense for dashboard controls.",
+    "container_padding": "px-6 md:px-12 lg:px-24"
+  },
+  "layout": {
+    "grid_system": {
+      "marketing": "Mode A: Tetris Grid (Asymmetrical, 12-col)",
+      "dashboard": "Mode B: Control Room Grid (Dense, 4-col, 100% height)",
+      "gallery": "Masonry / Bento Grid"
+    },
+    "border_radius": {
+      "outer": "rounded-xl",
+      "inner": "rounded-lg",
+      "buttons": "rounded-full"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-primary text-primary-foreground hover:bg-primary/90 shadow-[0_0_20px_rgba(99,102,241,0.3)] transition-all duration-300",
+      "secondary": "bg-secondary text-secondary-foreground hover:bg-secondary/80 border border-white/10",
+      "ghost": "hover:bg-white/5 text-foreground/80 hover:text-foreground"
+    },
+    "cards": {
+      "style": "Glassmorphism or Solid Dark",
+      "classes": "bg-card/50 backdrop-blur-xl border border-white/10 shadow-2xl"
+    },
+    "inputs": {
+      "style": "Minimalist",
+      "classes": "bg-white/5 border-white/10 focus:border-primary/50 focus:ring-primary/20 h-12"
+    }
+  },
+  "visual_enhancers": {
+    "glassmorphism": {
+      "backdrop_blur": "backdrop-blur-xl",
+      "background_opacity": "bg-black/60",
+      "border": "border-white/10"
+    },
+    "shadows": {
+      "glow": "shadow-[0_0_40px_-10px_rgba(99,102,241,0.3)]",
+      "ambient": "shadow-[0_20px_40px_-10px_rgba(0,0,0,0.5)]"
+    },
+    "textures": {
+      "noise": "url('/noise.png') opacity-5"
+    }
+  },
+  "motion": {
+    "library": "framer-motion",
+    "transitions": {
+      "default": {
+        "type": "spring",
+        "stiffness": 200,
+        "damping": 20
+      },
+      "hover": {
+        "duration": 0.2,
+        "ease": "easeOut"
+      }
+    },
+    "micro_interactions": "Scale up 1.02 on hover for cards. Glow intensity increase for buttons."
+  },
+  "images": {
+    "hero_background": {
+      "url": "https://images.unsplash.com/photo-1763259373398-6bc4561ad7e5?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "alt": "Abstract creative flow",
+      "category": "hero"
+    },
+    "gallery_samples": [
+      {
+        "url": "https://images.unsplash.com/photo-1565590915406-9c386cc9391d?crop=entropy&cs=srgb&fm=jpg&q=85",
+        "alt": "Neon City",
+        "category": "thumbnail"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1638896595627-108aea82b8d6?crop=entropy&cs=srgb&fm=jpg&q=85",
+        "alt": "Cyberpunk Street",
+        "category": "thumbnail"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1763932229117-58ee3fe1f84c?crop=entropy&cs=srgb&fm=jpg&q=85",
+        "alt": "Abstract 3D Shapes",
+        "category": "thumbnail"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1758391407668-6882230617ee?crop=entropy&cs=srgb&fm=jpg&q=85",
+        "alt": "Liquid Gradient",
+        "category": "thumbnail"
+      }
+    ]
+  },
+  "instructions_to_main_agent": {
+    "general": "You are building a high-end creative tool. Do not make it look like a generic admin dashboard. Use the 'Electric & Neon' archetype. Prioritize dark mode.",
+    "layout_rules": [
+      "Use the 'Control Room' grid for the main creation studio.",
+      "Use the 'Tetris' grid for the landing page.",
+      "Ensure the video player is the hero of the creation page - give it maximum space.",
+      "Sidebar for configuration should be collapsible or compact."
+    ],
+    "component_rules": [
+      "Use Shadcn UI for complex interactions (sliders, dropdowns, dialogs).",
+      "Customize Shadcn components to match the 'Electric' theme (remove rounded-md, use rounded-full or rounded-xl, darken backgrounds).",
+      "Use 'sonner' for notifications.",
+      "Use 'lucide-react' for icons."
+    ],
+    "universal_guidelines": [
+      "Do not use gradients for text unless it's a very large heading.",
+      "Do not use 'Inter' font.",
+      "Ensure all interactive elements have 'data-testid'.",
+      "Use 'framer-motion' for page transitions and layout animations."
+    ]
+  },
+  "universal_guidelines_for_main_agent": [
+    "You tend to converge toward generic, 'on distribution' outputs. Avoid this.",
+    "Dark colors look good when used independently without gradients. DO NOT use dark colors as gradients.",
+    "Create depth through layered design elements with z-index hierarchy.",
+    "Use glass-morphism effects with backdrop filters (12-24px blur).",
+    "You MUST NOT apply universal transition. Eg: 'transition: all'.",
+    "You MUST NOT center align the app container.",
+    "Always use modern button styles like pill-shaped.",
+    "NEVER use AI assistant Emoji characters.",
+    "Every interaction needs micro-animations.",
+    "Use 2-3x more spacing than feels comfortable.",
+    "Subtle grain textures, noise overlays, custom cursors, selection states, and loading animations: separates good from extraordinary.",
+    "Main agent relies on these image URLs. Missing categories = main agent will use placeholder text which is FORBIDDEN.",
+    "Prioritize using pre-existing components from src/components/ui when applicable.",
+    "Components MUST use named exports.",
+    "Pages MUST use default exports.",
+    "Use 'sonner' for toasts."
+  ]
+}
